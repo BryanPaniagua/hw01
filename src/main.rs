@@ -63,3 +63,9 @@ fn hunt_food(roll: u64) -> u64 {
 fn can_afford(gold: u64, cost: u64) -> bool {
     gold >= cost
 }
+
+fn print_status(gold: u64, food: u64, day: u64) {
+    println!("\n--- Status (Day {}) ---", day);
+    println!("Gold: {}", gold);
+    println!("Food: {}", food);
+}
