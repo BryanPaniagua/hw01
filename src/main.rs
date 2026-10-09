@@ -42,3 +42,10 @@ fn roll_die(seed: u64) -> u64 {
     rng.random_range(1..=6)
 }
 
+fn roll_many(seed: u64, count: u64) -> u64 {
+    let mut sum = 0;
+    for i in 0..count {
+        sum += roll_die(seed + i);
+    }
+    sum
+}
