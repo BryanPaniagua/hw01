@@ -17,3 +17,12 @@ fn print_menu() {
     print!("Choose an option (1-5): ");
     let _ = io::stdout().flush();
 }
+
+fn read_number(min: u64, max: u64) -> u64 {
+    loop {
+        let mut input = String::new();
+        if io::stdin().read_line(&mut input).is_err() {
+            println!("Error reading input. Please try again:");
+            continue;
+
+        }
