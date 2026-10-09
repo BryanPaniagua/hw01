@@ -26,3 +26,13 @@ fn read_number(min: u64, max: u64) -> u64 {
             continue;
 
         }
+
+        match input.trim().parse::<u64>() {
+            Ok(num) if num >= min && num <= max => return num,
+            _ => {
+                println!("Invalid input. Enter a whole number between {} and {}:", min, max);
+                let _ = io::stdout().flush();
+            }
+        }
+    }
+}
